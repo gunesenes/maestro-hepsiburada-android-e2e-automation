@@ -1,0 +1,259 @@
+appId: com.pozitron.hepsiburada
+---
+- launchApp:
+    clearState: true
+
+- scroll
+- scroll
+
+- scrollUntilVisible:
+    element:
+      id: layoutPremium 
+    direction: UP
+
+- tapOn:
+   id: searchTextField
+- inputText: "Laptop"
+- pressKey: Enter
+
+- tapOn:
+    point: 14%,43% #sıralama filtresi
+
+- tapOn: Çok satanlar
+
+- tapOn:
+    point: 4%,36%
+
+- tapOn: Ekran Kartı
+
+- tapOn: Nvidia GeForce RTX 5070
+
+- tapOn: 
+   id: btnApply
+
+- tapOn: İşlemci Tipi
+
+- tapOn: Intel Core i7
+
+- tapOn: 
+   id: btnApply
+
+- tapOn: Fiyat Aralığı
+
+- tapOn:
+   id: editTextPriceMin
+- inputText: "85000"
+
+- tapOn:
+   id: editTextPriceMax
+- inputText: "142500"
+
+- hideKeyboard
+
+- tapOn: 
+   id: btnApply
+
+- tapOn: Ram (Sistem Belleği)
+
+- tapOn: 32 GB
+- tapOn: 64 GB
+
+- tapOn: 
+   id: btnApply
+
+- tapOn: SSD Kapasitesi
+
+- tapOn: 1 TB
+- tapOn: 2 TB
+
+- tapOn: 
+   id: btnApply
+
+- scroll
+
+- tapOn: Renk
+
+- tapOn: Siyah
+
+- tapOn: 
+   id: btnApply
+
+- tapOn: 
+   id: btnApply
+
+- tapOn:
+    id: productBoxImage
+    index: 2
+
+- scroll
+
+- tapOn: Özellikler
+
+- tapOn: Tümünü gör
+
+- scroll
+- scroll
+
+- tapOn:
+   id: pdpAddToCart
+
+- tapOn: Sepete git
+
+- tapOn: Ürün sayısını artır
+
+- tapOn: Ürün sayısını azalt
+
+- tapOn:
+   id: goToCoButton
+
+- tapOn:
+   id: emailInput
+- inputText: "ahmetcan54677@gmail.com"
+
+- tapOn:
+   id: passwordInput
+- inputText: "Kayseri38tr."
+
+- tapOn:
+   id: loginButton
+
+- tapOn: Hesabım
+
+- scroll
+
+- tapOn: Adreslerim
+
+- tapOn: Yeni adres
+
+- tapOn: Ad
+- inputText: "Enes"
+
+- tapOn: Soyad
+- inputText: "Gunes"
+
+- hideKeyboard
+
+- tapOn: "+90"
+- inputText: "5458359698"
+
+- hideKeyboard
+
+- tapOn:
+    text: Ev
+    index: 1
+
+- scroll
+
+- tapOn: Seçiniz
+
+- tapOn: İSTANBUL
+
+- tapOn: Seçiniz
+
+- tapOn: Filterele
+- inputText: "esenler"
+
+
+- tapOn:
+    text: ESENLER
+    index: 1
+
+- tapOn: Seçiniz
+
+- tapOn: Filterele
+- inputText: "turgut"
+
+- scroll
+
+- tapOn: TURGUT REİS
+
+- tapOn:
+    below: "Adres"
+- inputText: "Adreste Yokuzzzzz"
+
+- hideKeyboard
+
+- tapOn: "Örnek: Evim, İş yerim vb."
+- inputText: "Evim"
+
+- hideKeyboard
+
+- tapOn:
+    point: 4%,69%
+
+- scroll
+
+- tapOn: Adresi Kaydet
+
+- tapOn: Sepetim
+
+- tapOn:
+    id: goToCoButton
+
+- tapOn: Kart ekle
+
+- tapOn: Kart numarası
+- inputText: "1212121212121212"
+
+- tapOn: Son kullanma tarihi
+- inputText: "1212"
+
+- tapOn: Güvenlik kodu
+- inputText: "123"
+
+- tapOn: Ad Soyad
+- inputText: "Enes Gunes"
+
+- tapOn:
+    id: agreementCheckbox
+
+- tapOn:
+    id: agreementCheckbox
+    index: 1
+
+- back
+
+- back
+
+- tapOn: Ürünü sil
+
+- tapOn: Hesabım
+
+- tapOn: Hesabım
+
+- scroll
+
+- tapOn: Adreslerim
+
+- tapOn:
+    point: 86%,40%
+
+- scroll
+
+- scroll
+
+- tapOn: Adresi sil
+
+- tapOn: Sil
+
+- tapOn: Hesabım
+
+- scroll
+
+- tapOn: Çıkış yap
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
